@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="logo">Portfolio</div>
+
+    <nav id="navLinks">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <button id="themeToggle">🌓</button>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero parallax">
+    <div class="hero-content">
+        <img src="1766938148051.jpg" alt="My Pic">
+      <h1>Abhay Gupta</h1>
+      <p>Frontend Developer & UI Enthusiast</p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View Work</a>
+        <a href="#contact" class="btn outline">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section reveal">
+    <h2>About</h2>
+    <p>
+      B.Tech IT Student | C++ | Web Development | Git & GitHub | Building AI Projects
+    </p>
+
+    <div class="skills">
+      <div class="skill"><span>HTML</span><div class="bar"><div style="width:90%"></div></div></div>
+      <div class="skill"><span>CSS</span><div class="bar"><div style="width:85%"></div></div></div>
+      <div class="skill"><span>JavaScript</span><div class="bar"><div style="width:80%"></div></div></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section reveal">
+    <h2>Projects</h2>
+
+    <div class="carousel">
+      <button id="prev">‹</button>
+
+      <div class="track" id="track">
+        <div class="card">Portfolio Website</div>
+        
+      </div>
+
+      <button id="next">›</button>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section reveal">
+    <h2>Experience</h2>
+
+    <div class="timeline">
+      <div class="item">Learning Phase</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section reveal">
+    <h2>Contact</h2>
+
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Name"/>
+      <input type="email" id="email" placeholder="Email"/>
+      <textarea id="message" placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+      <p id="formMsg"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>©Abhay Gupta 2026</p>
+    <div class="socials">
+      <a href="https://github.com/abhay-tsx">GitHub</a>
+      <a href="https://www.linkedin.com/in/abhay-gupta-psit/">LinkedIn</a>
+      <a href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSDbhCMfZqDvKhgDXHcvDxRpwbbCDpHPpWdgzPzDzRkNTfHTSGFjWkFdRsMVbSjrcSLlJgjt">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
